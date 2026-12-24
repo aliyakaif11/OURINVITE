@@ -91,7 +91,7 @@ function RevealLetter({ children }) {
           observer.disconnect();
         }
       },
-      { threshold: 0.18 }
+      { threshold: 0.05 }
     );
     observer.observe(node);
     return () => observer.disconnect();
@@ -127,83 +127,81 @@ export default function App() {
         <div className="scroll-cue" aria-hidden="true"><span /></div>
       </header>
 
-     
-<main>
-  <RevealLetter>
-    <p className="letter-date">With a sincere heart,</p>
-    <p>Aliya,</p>
+      <main>
+        <RevealLetter>
+          <p className="letter-date">With a sincere heart,</p>
+          <p>Aliya,</p>
 
-    <p>
-      I'm truly, deeply sorry for my attitude, my words, and the way I
-      treated you. I've been thinking about everything that happened and
-      about how much I hurt you. I don't want to make excuses or blame
-      circumstances. I know I was wrong, and I take full responsibility
-      for the way I behaved.
-    </p>
+          <p>
+            I'm truly, deeply sorry for my attitude, my words, and the way I
+            treated you. I've been thinking about everything that happened and
+            about how much I hurt you. I don't want to make excuses or blame
+            circumstances. I know I was wrong, and I take full responsibility
+            for the way I behaved.
+          </p>
 
-    <p>
-      I'm sorry for letting my anger take control of me. I'm sorry for
-      telling you to leave, asking you to go, bringing up breaking up,
-      and making you feel like walking away was easier for me than
-      understanding you. I'm especially sorry for not answering your
-      calls. You were trying to reach me, and instead of being there
-      for you, I made you feel even more alone. I know that must have
-      hurt, and I regret it.
-    </p>
+          <p>
+            I'm sorry for letting my anger take control of me. I'm sorry for
+            telling you to leave, asking you to go, bringing up breaking up,
+            and making you feel like walking away was easier for me than
+            understanding you. I'm especially sorry for not answering your
+            calls. You were trying to reach me, and instead of being there
+            for you, I made you feel even more alone. I know that must have
+            hurt, and I regret it.
+          </p>
 
-    <p>
-      I want you to understand what happened inside me, not as an excuse,
-      but as something I should have handled differently. When you
-      mentioned your ex and said you would text him or go to him, it
-      hurt me deeply. I felt jealous, insecure, and overwhelmed, and
-      I reacted with anger instead of communicating my feelings.
-      But no matter how hurt I felt, I had no right to speak to you
-      that way or make you feel unwanted.
-    </p>
+          <p>
+            I want you to understand what happened inside me, not as an excuse,
+            but as something I should have handled differently. When you
+            mentioned your ex and said you would text him or go to him, it
+            hurt me deeply. I felt jealous, insecure, and overwhelmed, and
+            I reacted with anger instead of communicating my feelings.
+            But no matter how hurt I felt, I had no right to speak to you
+            that way or make you feel unwanted.
+          </p>
 
-    <p>
-      I promise that even if we ever have a disagreement about your
-      past, your ex, his love, his care, or anything connected to him,
-      I will not let my anger control my words or actions again.
-      I will listen, communicate, and try to understand instead of
-      becoming angry, saying hurtful things, or pushing you away.
-      You deserve patience, respect, and emotional security.
-    </p>
+          <p>
+            I promise that even if we ever have a disagreement about your
+            past, your ex, his love, his care, or anything connected to him,
+            I will not let my anger control my words or actions again.
+            I will listen, communicate, and try to understand instead of
+            becoming angry, saying hurtful things, or pushing you away.
+            You deserve patience, respect, and emotional security.
+          </p>
 
-    <p>
-      Aliya, our bond means so much more to me than my actions showed
-      that day. I never wanted you to feel unimportant, unwanted, or
-      like your place in my life could disappear because of one
-      argument. I miss our conversations, your calls, our little
-      moments, and the warmth we shared. I wish I had handled
-      everything with love instead of anger.
-    </p>
+          <p>
+            Aliya, our bond means so much more to me than my actions showed
+            that day. I never wanted you to feel unimportant, unwanted, or
+            like your place in my life could disappear because of one
+            argument. I miss our conversations, your calls, our little
+            moments, and the warmth we shared. I wish I had handled
+            everything with love instead of anger.
+          </p>
 
-    <p>
-      I understand that saying sorry cannot immediately erase the
-      pain I caused. I don't expect you to forget everything or
-      pretend nothing happened. I know that rebuilding trust takes
-      more than beautiful words. I want to show you through my
-      actions that I can be more patient, mature, understanding,
-      and careful with your feelings.
-    </p>
+          <p>
+            I understand that saying sorry cannot immediately erase the
+            pain I caused. I don't expect you to forget everything or
+            pretend nothing happened. I know that rebuilding trust takes
+            more than beautiful words. I want to show you through my
+            actions that I can be more patient, mature, understanding,
+            and careful with your feelings.
+          </p>
 
-    <p>
-      I cannot change what happened, but I genuinely want to change
-      the way I handle things from now on. I don't want my ego,
-      jealousy, or anger to hurt the person who means so much to me.
-      You deserve a version of me that knows how to listen even
-      when things get difficult.
-    </p>
+          <p>
+            I cannot change what happened, but I genuinely want to change
+            the way I handle things from now on. I don't want my ego,
+            jealousy, or anger to hurt the person who means so much to me.
+            You deserve a version of me that knows how to listen even
+            when things get difficult.
+          </p>
 
-    <p className="letter-ending">
-      Whenever you're ready, I'm here. Take all the time you need.
-      I'm not asking you to forget the hurt overnight. I'm only
-      asking you to forgive me when your heart is ready.
-      I'm truly sorry, Aliya. I miss you, and I love you.
-    </p>
-  </RevealLetter>
-</main>
+          <p className="letter-ending">
+            Whenever you're ready, I'm here. Take all the time you need.
+            I'm not asking you to forget the hurt overnight. I'm only
+            asking you to forgive me when your heart is ready.
+            I'm truly sorry, Aliya. I miss you, and I love you.
+          </p>
+        </RevealLetter>
 
         <section className="promises" aria-labelledby="promise-title">
           <p className="section-kicker">A promise, not just words</p>
