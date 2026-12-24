@@ -152,11 +152,11 @@ function HeartGame() {
       ) : (
         <div className="game-surprise">
           <h3>You collected all five! 🥹</h3>
-          <p>
-            If I could send you five things right now, they'd be five hugs,
-            five smiles, and five sincere apologies. I'm sorry, Aliya.
-            You mean so much to me. 💗
-          </p>
+<p>
+  If I could send you five things right now, they'd be five
+  reasons to smile, five beautiful memories, and five sincere
+  apologies. I'm truly sorry, Aliya. You mean so much to me. 💗
+</p>
         </div>
       )}
     </div>
