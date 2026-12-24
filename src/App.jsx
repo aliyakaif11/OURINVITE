@@ -100,12 +100,13 @@ function BirthdayCountdown() {
 
       <div className="birthday-note">
         <h3>One promise from me to you 💌</h3>
-        <p>
-          I'll make your birthday special, bae. I want to make you smile,
-          make beautiful memories with you, and give you a day full of
-          happiness. Anything you wish for, Aliya, tell me. I'll do my
-          best to make it happen. You deserve to feel special. ❤️
-        </p>
+   <p>
+  I'll make your birthday special, bae. I want to see you
+  smile, create beautiful memories with you, and make your
+  day full of happiness. Anything you wish for, Aliya,
+  just tell me. I'll do my best to make it happen.
+  You deserve all the happiness in the world. ❤️
+</p>
         <span>With love, Kaif ♡</span>
       </div>
     </div>
