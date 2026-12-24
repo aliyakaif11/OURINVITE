@@ -131,50 +131,68 @@ export default function App() {
           <p className="letter-date">With a sincere heart,</p>
           <p>Aliya,</p>
           <p>
-            I'm truly, deeply sorry for my attitude, my reactions, and the way I treated you.
-            I know I hurt you, and honestly, I regret every moment I made you feel that you weren't
-            important to me.
+            I don't even know how to put everything in words right now. I'm genuinely, deeply sorry.
+            My heart feels heavy thinking about how things turned out between us and how badly I handled
+            everything today.
           </p>
           <p>
-            I am sorry for telling you to leave, for bringing up breaking up, for asking you to go
-            away, and especially for not picking up your calls when you needed me. Instead of listening
-            to you, understanding you, and handling the situation with maturity, I let my anger take
-            control. I know I made everything worse, and I take full responsibility for that.
+            I know I made mistakes. I know my attitude, my anger, and my words hurt you. Telling you
+            to leave, bringing up breaking up, and not answering your calls were things I should never
+            have done. I wish I could go back to those moments and handle everything differently.
+            Instead of getting angry, I should have listened. Instead of pushing you away, I should
+            have tried to understand you. I'm truly ashamed of the way I reacted.
           </p>
           <p>
-            I want to be honest about something. When you mentioned your ex, saying you would text
-            him or go to him, it hurt me deeply. I became angry and overwhelmed, and I reacted in a
-            way I should never have. But Aliya, that is an explanation of what I felt, not an excuse
-            for what I did. No matter how hurt, jealous, or angry I felt, I had no right to speak to
-            you that way, push you away, or ignore your calls.
+            But Aliya, I hope you also remember everything we have shared. We have made so many beautiful
+            memories together. We have been through so many arguments, so many difficult moments, and
+            so many times when breaking up became part of our conversations. You brought up ending
+            things so many times, and there were moments when your words hurt me, when you said things
+            about me and even my family that were extremely painful. Still, I kept coming back. Not
+            because I didn't get hurt, but because I loved you, valued our bond, and couldn't simply
+            throw away everything we had built together.
           </p>
           <p>
-            I promise you that even if something like this comes up again, even if you mention your
-            ex, his love, his care, or anything connected to your past, I will not react with anger
-            like this. I will not lose my temper, threaten to leave, tell you to go, or make you feel
-            that our relationship can be thrown away in a moment of anger. I will learn to communicate
-            instead of reacting. You deserve patience, understanding, and emotional security.
+            I know I wasn't perfect either. Today, for the second time, I was the one who brought up
+            breaking up, and I genuinely regret saying it. I should never have allowed my anger to reach
+            that point. I know how painful those words can be, especially when they come from someone
+            you love.
           </p>
           <p>
-            I never wanted to make you feel unwanted or make you question your place in my life.
-            But I understand that my actions may have made you feel exactly that, and I'm genuinely sorry.
+            When you mentioned your ex, his love, his care, and saying you would text him or go to him,
+            it hurt me deeply. I became jealous, insecure, and overwhelmed. I reacted with anger, but I
+            want you to know that even when something hurts me, I should never make you feel unwanted or
+            disposable. I promise I will work on controlling my anger. Even if your past comes up again,
+            I will try to respond with patience rather than anger. I want to communicate, not fight.
           </p>
           <p>
-            Aliya, please forgive me. I'm not asking you to forget everything immediately or pretend
-            that nothing happened. I just want you to know that I recognise my mistakes, I regret
-            hurting you, and I genuinely want to change the way I handle things.
+            Seeing that you've blocked me on Snapchat hurts, but I understand that you may need distance
+            right now. I'm not writing this to force you to unblock me or to make you feel guilty. I just
+            wish you could see how much I regret my actions and how much our relationship means to me.
           </p>
           <p>
-            You mean so much to me. I don't want my ego, anger, or immature reactions to destroy
-            something that is precious to me. I miss your calls, our conversations, our warmth, and
-            the happiness we share.
+            Aliya, after everything, I never wanted us to become strangers. I never wanted all those
+            beautiful memories to be overshadowed by our anger, ego, and hurtful words. I know an apology
+            cannot undo what happened, and I know I cannot ask you to forget your pain just because I'm
+            feeling sorry today.
           </p>
           <p>
-            I'm sorry, Aliya. Not just for what happened, but for making you feel hurt by someone who
-            should have made you feel loved and safe.
+            I am genuinely sorry for hurting you. I'm sorry for the times I made you cry, for the times
+            I made you feel unheard, and for the moments when my anger was louder than my love.
+          </p>
+          <p>
+            I wish we could both understand each other's pain instead of competing over who hurt whom
+            more. I don't want a relationship where either of us has to feel afraid of being left every
+            time we argue. I want us to learn, grow, respect each other, and handle difficult moments differently.
+          </p>
+          <p>
+            I don't know what you are thinking right now or what you have decided. But please know that
+            I never considered our memories meaningless. You mattered to me, our moments mattered to me,
+            and what we shared will never be something I can simply pretend didn't happen.
           </p>
           <p className="letter-ending">
-            I love you, and I hope one day my actions will make you feel that more than my words ever could.
+            I'm sorry, Aliya. From the deepest part of my heart. I wish I had handled today differently.
+            I love you, and I truly hope that someday we can look at each other without all this hurt
+            between us.
           </p>
         </RevealLetter>
 
